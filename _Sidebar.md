@@ -1,6 +1,6 @@
 * [[Home]]
 * Basic Syntax
-  + [[Vars & Vals]]
+  + [[Vars and Vals]]
   + [[Functions]]
   + [[Classes]]
   + [[Traits]]
@@ -9,6 +9,7 @@
   + [[Macro]]
   + [[Packages]]
 * Language Features
+  + [[Auto Inferred Types]]
   + [[Minimum Runtime]]
   + [[Reflection]]
   + [[ABI & Metadata]]
